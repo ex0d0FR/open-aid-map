@@ -1,0 +1,16 @@
+name: "Signaler un besoin local / Report a local need"
+description: Un manque constaté sur le terrain. / A gap you see on the ground.
+title: "[Besoin local] "
+labels: ["contribution", "local-need"]
+body:
+  - type: markdown
+    attributes:
+      value: "Ne donnez jamais l'emplacement de personnes qui dorment dehors, ni d'informations sur une personne. / Never give where people sleep rough, or details about a person."
+  - type: input
+    id: place
+    attributes: { label: "Ville ou quartier / Town or neighbourhood" }
+    validations: { required: true }
+  - type: textarea
+    id: description
+    attributes: { label: "Le besoin / The need" }
+    validations: { required: true }

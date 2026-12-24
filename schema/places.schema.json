@@ -1,0 +1,19 @@
+{
+  "$id": "places.schema.json",
+  "title": "Points on the map: priority neighbourhoods and summer centres",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "type", "name", "area", "lat", "lon"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {"type": "string", "pattern": "^(qpv|asa)-[a-z0-9-]+$"},
+      "type": {"enum": ["priority_neighbourhood", "summer_centre"]},
+      "name": {"type": "string", "minLength": 1},
+      "area": {"type": "string", "description": "Town and department code, e.g. 'Grigny (91)', or 'Paris 13e'"},
+      "lat": {"type": "number"}, "lon": {"type": "number"},
+      "poverty_rate": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+      "notes": {"type": "array", "items": {"$ref": "i18n.schema.json"}}
+    }
+  }
+}

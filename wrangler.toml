@@ -1,0 +1,52 @@
+# Cloudflare Worker that serves the site (./site) and the /api endpoints.
+# Deploy: npm run deploy   (runs the data build first)
+name = "open-aid-map"
+main = "worker/src/index.js"
+compatibility_date = "2026-12-17"
+workers_dev = true
+
+# Your domain. Uncomment once the Worker is deployed (Cloudflare creates the DNS record).
+# routes = [{ pattern = "idf.engadi.org", custom_domain = true }]
+
+[assets]
+directory = "./site"
+binding = "ASSETS"
+
+# Workers AI binding: every model call goes through AI Gateway (see AI_GATEWAY_ID).
+[ai]
+binding = "AI"
+
+[vars]
+AI_GATEWAY_ID = "open-aid-map"
+# A Workers AI model (no extra key) or a third-party model through the gateway,
+# e.g. "anthropic/claude-haiku-5-5" with Unified Billing or a key stored in the gateway.
+ASK_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+REVIEW_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+ASK_CACHE_TTL = "86400"
+GITHUB_REPO = "ex0d0FR/open-aid-map"
+# Other sites allowed to call the API from a browser (comma-separated). Your own domain is always allowed.
+ALLOWED_ORIGINS = ""
+# Optional anti-spam: Turnstile site key here, secret with `wrangler secret put TURNSTILE_SECRET`.
+TURNSTILE_SITEKEY = ""
+# Used by the weekly watch to read the data (the assets binding is not available to cron triggers on every plan).
+SITE_URL = "https://idf.engadi.org"
+
+# Secrets (never in this file):
+#   wrangler secret put GITHUB_TOKEN      fine-grained token, this repo only, "Issues: read and write"
+#   wrangler secret put TURNSTILE_SECRET  optional
+
+[[ratelimits]]
+name = "ASK_LIMITER"
+namespace_id = "4101"
+simple = { limit = 8, period = 60 }
+
+[[ratelimits]]
+name = "CONTRIB_LIMITER"
+namespace_id = "4102"
+simple = { limit = 3, period = 60 }
+
+[triggers]
+crons = ["17 6 * * 1"]   # Mondays 06:17 UTC
+
+[observability]
+enabled = true

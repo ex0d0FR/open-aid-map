@@ -1,0 +1,41 @@
+name: "Ajouter une structure / Add an organisation"
+description: Une association, une église, un service public qui aide sur le territoire. / An association, church or public service that helps locally.
+title: "[Nouvelle structure] "
+labels: ["contribution", "new-organisation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Seulement des organisations et des services publics — jamais des personnes privées, jamais l'emplacement de personnes à la rue.
+        Only organisations and public services — never private individuals, never where people sleep rough.
+  - type: input
+    id: place
+    attributes: { label: "Ville ou quartier / Town or neighbourhood", placeholder: "Champigny-sur-Marne" }
+    validations: { required: true }
+  - type: input
+    id: name
+    attributes: { label: "Nom / Name" }
+    validations: { required: true }
+  - type: input
+    id: address
+    attributes: { label: "Adresse / Address" }
+  - type: input
+    id: phone
+    attributes: { label: "Téléphone de la structure / Organisation's phone" }
+  - type: input
+    id: website
+    attributes: { label: "Site web / Website", placeholder: "https://" }
+  - type: textarea
+    id: description
+    attributes: { label: "Services, horaires, public, langues / Services, hours, who it serves, languages" }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: "Source (lien, appel, visite) / Source (link, call, visit)" }
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: "Règles / Rules"
+      options:
+        - label: "Ouvert à tous, sans condition religieuse / Open to everyone, no religious condition"
+          required: true

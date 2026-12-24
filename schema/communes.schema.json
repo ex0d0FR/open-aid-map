@@ -1,0 +1,25 @@
+{
+  "$id": "communes.schema.json",
+  "title": "Towns",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["name", "dept", "lat", "lon"],
+    "additionalProperties": false,
+    "properties": {
+      "name": {"type": "string", "minLength": 1},
+      "insee": {"type": "string", "pattern": "^[0-9AB]{5}$", "description": "Official commune code (code INSEE / COG)"},
+      "dept": {"type": "string"},
+      "lat": {"type": "number", "minimum": -90, "maximum": 90},
+      "lon": {"type": "number", "minimum": -180, "maximum": 180},
+      "poverty_rate": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+      "rough_sleepers": {"type": "object", "required": ["count", "year"], "additionalProperties": false,
+        "properties": {"count": {"type": ["integer", "null"], "minimum": 0, "description": "null = the town runs no count"}, "year": {"type": "integer"}}},
+      "needs": {"type": "array", "items": {"$ref": "i18n.schema.json"}},
+      "available": {"type": "array", "items": {"$ref": "i18n.schema.json"}},
+      "missing": {"type": "array", "items": {"$ref": "i18n.schema.json"}},
+      "students": {"type": "boolean", "description": "University town: triggers student-aid suggestions"},
+      "home": {"type": "boolean", "description": "Where the maintaining organisation works"}
+    }
+  }
+}

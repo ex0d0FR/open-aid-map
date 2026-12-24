@@ -1,0 +1,72 @@
+{
+  "id": "idf",
+  "name": {
+    "fr": "Île-de-France",
+    "en": "Île-de-France",
+    "es": "Île-de-France"
+  },
+  "site_title": "IDF Aid Mapping",
+  "languages": [
+    "fr",
+    "en",
+    "es"
+  ],
+  "default_language": "fr",
+  "home": {
+    "dept": "94",
+    "commune": "Champigny-sur-Marne"
+  },
+  "map": {
+    "bounds": [
+      [
+        1.44,
+        48.12
+      ],
+      [
+        3.56,
+        49.24
+      ]
+    ]
+  },
+  "indicators": {
+    "poverty_rate": {
+      "year": 2023,
+      "regional_average": 17.3,
+      "source": "Insee, Filosofi 2023",
+      "published": "2026-08-06",
+      "url": "https://www.insee.fr/fr/statistiques/8984748",
+      "note": {
+        "fr": "Insee a refondu le dispositif (« Filosofi 2 ») pour l'édition 2023 : une partie de la hausse par rapport aux éditions précédentes peut venir du changement de méthode.",
+        "en": "Insee redesigned the system (\"Filosofi 2\") for the 2023 edition: part of the rise compared with earlier editions may come from the change of method.",
+        "es": "Insee rediseñó el sistema («Filosofi 2») para la edición 2023: parte del aumento respecto a ediciones anteriores puede deberse al cambio de método."
+      },
+      "region_code": "11"
+    },
+    "rough_sleepers": {
+      "year": 2026,
+      "source": "Nuit de la Solidarité, janvier 2026"
+    }
+  },
+  "summer_centres_period": {
+    "fr": "17 juillet – 28 août 2026",
+    "en": "17 July – 28 August 2026",
+    "es": "17 de julio – 28 de agosto de 2026"
+  },
+  "contribute": {
+    "repo": "ex0d0FR/open-aid-map",
+    "email": ""
+  },
+  "watch": [
+    {
+      "id": "filosofi-poverty",
+      "label": "Insee Filosofi — taux de pauvreté (commune, département, région)",
+      "datagouv_dataset": "69b98967c2b58654a828f944",
+      "feeds": [
+        "communes.poverty_rate",
+        "departments.poverty_rate",
+        "territory.indicators.poverty_rate"
+      ],
+      "seen": "2026-11-04"
+    }
+  ]
+}

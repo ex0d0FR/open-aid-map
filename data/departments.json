@@ -1,0 +1,605 @@
+[
+  {
+    "code": "93",
+    "name": "Seine-Saint-Denis",
+    "poverty_rate": 29.5,
+    "summer_centres": 1,
+    "need": {
+      "fr": "≈ 280 000 personnes pauvres ; 85 % de la population vit dans des communes « publics très fragiles » ; épicentre des campements de migrants et des mineurs non accompagnés ; 395 personnes comptées à la rue à Saint-Denis.",
+      "en": "≈ 280,000 people in poverty; 85% of the population lives in \"highly fragile\" communes; epicentre of migrant camps and unaccompanied minors; 395 people counted sleeping rough in Saint-Denis.",
+      "es": "≈ 280.000 personas en situación de pobreza; el 85 % de la población vive en municipios «muy frágiles»; epicentro de los campamentos de migrantes y de menores no acompañados; 395 personas contadas durmiendo en la calle en Saint-Denis."
+    },
+    "available": [
+      {
+        "fr": "Restos du Cœur 93 : 35 000 personnes servies chaque semaine, ~1 300 bénévoles",
+        "en": "Restos du Cœur 93: 35,000 people served weekly, ~1,300 volunteers",
+        "es": "Restos du Cœur 93: 35.000 personas atendidas cada semana, ~1.300 voluntarios"
+      },
+      {
+        "fr": "Secours Populaire, Secours Catholique, Croix-Rouge : présence dense",
+        "en": "Secours Populaire, Secours Catholique, Croix-Rouge: dense presence",
+        "es": "Secours Populaire, Secours Catholique, Croix-Rouge: presencia densa"
+      },
+      {
+        "fr": "Centre d'été ASA à Pantin",
+        "en": "ASA summer centre in Pantin",
+        "es": "Centro de verano ASA en Pantin"
+      },
+      {
+        "fr": "Fortes enveloppes politique de la ville",
+        "en": "Strong politique-de-la-ville funding",
+        "es": "Fuertes dotaciones de la política urbana (politique de la ville)"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Continuité estivale au-delà de Pantin",
+        "en": "Summer continuity beyond Pantin",
+        "es": "Continuidad en verano más allá de Pantin"
+      },
+      {
+        "fr": "Maraudes et accompagnement des mineurs non accompagnés",
+        "en": "Street outreach and support for unaccompanied minors",
+        "es": "Rondas de calle y acompañamiento de menores no acompañados"
+      },
+      {
+        "fr": "Permanences d'accès aux droits (public largement étranger, non-recours élevé)",
+        "en": "Access-to-rights permanences (largely foreign-national public, high non-take-up)",
+        "es": "Permanencias de acceso a derechos (público mayoritariamente extranjero, alta no solicitud)"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Logement / rue : 395 personnes comptées à Saint-Denis, campements récurrents, 115 saturé",
+        "en": "Housing / street: 395 counted in Saint-Denis, recurring camps, saturated 115 hotline",
+        "es": "Vivienda / calle: 395 personas contadas en Saint-Denis, campamentos recurrentes, línea 115 saturada"
+      },
+      {
+        "fr": "Jeunesse : chômage des jeunes de QPV parmi les plus élevés ; campus de Villetaneuse en forte précarité",
+        "en": "Youth: among the highest QPV youth unemployment; Villetaneuse campus in deep precarity",
+        "es": "Juventud: uno de los desempleos juveniles más altos de los QPV; campus de Villetaneuse en gran precariedad"
+      },
+      {
+        "fr": "Droits & numérique : public majoritairement étranger dans les accueils — besoin massif d'écrivains publics et de traduction",
+        "en": "Rights & digital: largely foreign-born public at aid points — massive need for écrivains publics and translation",
+        "es": "Derechos y digital: público mayoritariamente nacido en el extranjero en los puntos de ayuda — enorme necesidad de escribientes públicos y de traducción"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Franc-Moisin / Saussaie (Saint-Denis)"
+      },
+      {
+        "name": "Quatre-Chemins (Aubervilliers/Pantin)"
+      },
+      {
+        "name": "Clichy-sous-Bois / Montfermeil"
+      }
+    ]
+  },
+  {
+    "code": "95",
+    "name": "Val-d'Oise",
+    "poverty_rate": 19.4,
+    "summer_centres": 0,
+    "need": {
+      "fr": "2e taux de pauvreté régional ; QPV jusqu'à 43 % (Argenteuil, Garges, Villiers-le-Bel, Goussainville) ; forte concentration d'hôtels sociaux ; frange rurale du Vexin éloignée de l'aide.",
+      "en": "2nd-highest regional poverty; QPVs up to 43% (Argenteuil, Garges, Villiers-le-Bel, Goussainville); heavy concentration of social hotels; rural Vexin fringe far from aid.",
+      "es": "2.ª tasa de pobreza de la región; QPV de hasta el 43 % (Argenteuil, Garges, Villiers-le-Bel, Goussainville); fuerte concentración de hoteles sociales; franja rural del Vexin lejos de la ayuda."
+    },
+    "available": [
+      {
+        "fr": "Restos du Cœur : Argenteuil, Gonesse, Goussainville, Sarcelles, Persan…",
+        "en": "Restos du Cœur: Argenteuil, Gonesse, Goussainville, Sarcelles, Persan…",
+        "es": "Restos du Cœur: Argenteuil, Gonesse, Goussainville, Sarcelles, Persan…"
+      },
+      {
+        "fr": "Secours Populaire 95 (Saint-Ouen-l'Aumône)",
+        "en": "Secours Populaire 95 (Saint-Ouen-l'Aumône)",
+        "es": "Secours Populaire 95 (Saint-Ouen-l'Aumône)"
+      },
+      {
+        "fr": "ESPERER 95 : SIAO départemental et carte de l'aide alimentaire",
+        "en": "ESPERER 95: departmental SIAO and food-aid map",
+        "es": "ESPERER 95: SIAO departamental y mapa de la ayuda alimentaria"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Zéro centre d'été — le manque le plus net de la région",
+        "en": "Zero summer centres — the region's clearest gap",
+        "es": "Ningún centro de verano — el vacío más claro de la región"
+      },
+      {
+        "fr": "Couverture de la frange rurale (Vexin)",
+        "en": "Rural Vexin fringe coverage",
+        "es": "Cobertura de la franja rural del Vexin"
+      },
+      {
+        "fr": "Accès aux droits dans les QPV",
+        "en": "Access to rights in the QPVs",
+        "es": "Acceso a derechos en los QPV"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Logement : très forte concentration d'hôtels sociaux (Paris + 93 + 95 : 58 % du parc régional)",
+        "en": "Housing: very heavy social-hotel concentration (Paris + 93 + 95 hold 58% of the regional stock)",
+        "es": "Vivienda: concentración muy fuerte de hoteles sociales (París + 93 + 95 reúnen el 58 % de la oferta regional)"
+      },
+      {
+        "fr": "Jeunesse : QPV parmi les plus jeunes de France (Sarcelles, Garges) ; aide étudiante quasi absente autour de Cergy",
+        "en": "Youth: some of France's youngest QPVs (Sarcelles, Garges); almost no student aid around Cergy",
+        "es": "Juventud: algunos de los QPV más jóvenes de Francia (Sarcelles, Garges); casi ninguna ayuda estudiantil en torno a Cergy"
+      },
+      {
+        "fr": "Numérique : frange rurale du Vexin éloignée des services publics, y compris numériques",
+        "en": "Digital: rural Vexin fringe far from public services, digital included",
+        "es": "Digital: franja rural del Vexin lejos de los servicios públicos, también los digitales"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Champagne / Joliot-Curie (Argenteuil)",
+        "rate": "≈43 %"
+      },
+      {
+        "name": "Terres de Garges (Garges-lès-Gonesse)",
+        "rate": "≈42 %"
+      },
+      {
+        "name": "Village – PLM (Villiers-le-Bel)",
+        "rate": "≈40 %"
+      },
+      {
+        "name": "Grandes Bornes (Goussainville)",
+        "rate": "≈40 %"
+      }
+    ]
+  },
+  {
+    "code": "94",
+    "name": "Val-de-Marne",
+    "poverty_rate": 18.4,
+    "summer_centres": 2,
+    "need": {
+      "fr": "Près d'un mineur sur deux sous le seuil de pauvreté dans les QPV ; ~181 000 habitants en quartier prioritaire ; précarité étudiante aiguë autour de l'UPEC (Créteil, 2e/3e ville étudiante la plus chère de France) ; loyers privés 3e plus élevés de la région.",
+      "en": "Nearly one minor in two below the poverty line in its QPVs; ~181,000 residents in priority neighborhoods; acute student precarity around UPEC (Créteil, France's 2nd/3rd most expensive student city); 3rd-highest private rents in the region.",
+      "es": "Casi uno de cada dos menores bajo el umbral de pobreza en sus QPV; ~181.000 habitantes en barrios prioritarios; precariedad estudiantil aguda en torno a la UPEC (Créteil, 2.ª/3.ª ciudad universitaria más cara de Francia); 3.er nivel de alquileres privados más alto de la región."
+    },
+    "available": [
+      {
+        "fr": "Centres d'été ASA à Villejuif et Créteil",
+        "en": "ASA summer centres in Villejuif and Créteil",
+        "es": "Centros de verano ASA en Villejuif y Créteil"
+      },
+      {
+        "fr": "BAPIF (Banque Alimentaire) basée à Arcueil",
+        "en": "BAPIF (food bank) headquartered in Arcueil",
+        "es": "BAPIF (banco de alimentos) con sede en Arcueil"
+      },
+      {
+        "fr": "Restos du Cœur 94 : 21 centres, 3 M+ repas/an",
+        "en": "Restos du Cœur 94: 21 centres, 3M+ meals/year",
+        "es": "Restos du Cœur 94: 21 centros, más de 3 M de comidas/año"
+      },
+      {
+        "fr": "Secours Catholique, Secours Populaire, Croix-Rouge, MPT/centres sociaux",
+        "en": "Secours Catholique, Secours Populaire, Croix-Rouge, community centres",
+        "es": "Secours Catholique, Secours Populaire, Croix-Rouge, centros sociales"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Champigny : Restos fermés du 11 juil. au 23 août, pas de relais local",
+        "en": "Champigny: Restos closed 11 Jul–23 Aug, no local relay",
+        "es": "Champigny: Restos cerrado del 11 de jul. al 23 de ago., ningún relevo local"
+      },
+      {
+        "fr": "Épicerie solidaire pérenne confirmée à Champigny",
+        "en": "No confirmed year-round solidarity grocery in Champigny",
+        "es": "Ninguna tienda solidaria permanente confirmada en Champigny"
+      },
+      {
+        "fr": "Épicerie étudiante à l'UPEC (projet AGORAé en attente)",
+        "en": "Student grocery at UPEC (AGORAé project pending)",
+        "es": "Tienda estudiantil en la UPEC (proyecto AGORAé pendiente)"
+      },
+      {
+        "fr": "Décompte du sans-abrisme (la ville ne participe pas à la Nuit de la Solidarité)",
+        "en": "Homelessness count (the city sits out the Nuit de la Solidarité)",
+        "es": "Recuento de personas sin hogar (la ciudad no participa en la Nuit de la Solidarité)"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Logement / rue : la plupart des communes — dont Champigny — ne comptent pas leur sans-abrisme ; loyers privés 3e du pays",
+        "en": "Housing / street: most communes — Champigny included — run no homelessness count; 3rd-highest private rents",
+        "es": "Vivienda / calle: la mayoría de los municipios — Champigny incluido — no hacen recuento de personas sin hogar; 3.er nivel de alquileres privados más alto"
+      },
+      {
+        "fr": "Étudiants : UPEC/Créteil parmi les villes étudiantes les plus chères ; épicerie AGORAé toujours en attente",
+        "en": "Students: UPEC/Créteil among the most expensive student cities; AGORAé grocery still pending",
+        "es": "Estudiantes: UPEC/Créteil entre las ciudades universitarias más caras; tienda AGORAé aún pendiente"
+      },
+      {
+        "fr": "Emploi & droits : écrivains publics existants mais saturés et fermés le soir — le créneau de la permanence",
+        "en": "Employment & rights: existing écrivains publics saturated and closed evenings — the permanence's niche",
+        "es": "Empleo y derechos: escribientes públicos existentes pero saturados y cerrados por la tarde — el nicho de la permanencia"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Le Bois l'Abbé (Champigny/Chennevières)",
+        "rate": "≈35–40 %"
+      },
+      {
+        "name": "Les Mordacs (Champigny)",
+        "rate": "≈32 %"
+      },
+      {
+        "name": "Les Tarterêts voisins : voir 91"
+      },
+      {
+        "name": "Mont-Mesly (Créteil)"
+      }
+    ]
+  },
+  {
+    "code": "75",
+    "name": "Paris",
+    "poverty_rate": 16.8,
+    "summer_centres": 5,
+    "need": {
+      "fr": "305 500 personnes pauvres en valeur absolue ; 3 857 personnes comptées à la rue (2026) ; campements récurrents de mineurs non accompagnés ; personnes âgées isolées en août.",
+      "en": "305,500 people in poverty in absolute terms; 3,857 counted sleeping rough (2026); recurring unaccompanied-minor camps; isolated elderly in August.",
+      "es": "305.500 personas en situación de pobreza en cifras absolutas; 3.857 personas contadas durmiendo en la calle (2026); campamentos recurrentes de menores no acompañados; personas mayores aisladas en agosto."
+    },
+    "available": [
+      {
+        "fr": "5 centres d'été ASA",
+        "en": "5 ASA summer centres",
+        "es": "5 centros de verano ASA"
+      },
+      {
+        "fr": "Tissu associatif le plus dense de France (Restos, Emmaüs, Armée du Salut, Ordre de Malte…)",
+        "en": "France's densest associative fabric (Restos, Emmaüs, Armée du Salut, Ordre de Malte…)",
+        "es": "El tejido asociativo más denso de Francia (Restos, Emmaüs, Armée du Salut, Ordre de Malte…)"
+      },
+      {
+        "fr": "Sièges de l'aide étudiante (Linkee, Cop1, AGORAé)",
+        "en": "Student-aid headquarters (Linkee, Cop1, AGORAé)",
+        "es": "Sedes de la ayuda estudiantil (Linkee, Cop1, AGORAé)"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Prise en charge stable des mineurs non accompagnés",
+        "en": "Stable care for unaccompanied minors",
+        "es": "Atención estable a los menores no acompañados"
+      },
+      {
+        "fr": "Présence estivale auprès des aînés isolés",
+        "en": "Summer presence for isolated elderly",
+        "es": "Presencia en verano junto a las personas mayores aisladas"
+      },
+      {
+        "fr": "Espace très concurrentiel : faible valeur ajoutée pour un nouvel entrant",
+        "en": "Highly competitive space: low added value for a new entrant",
+        "es": "Espacio muy competido: poco valor añadido para una nueva entidad"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Rue : 3 857 personnes sans abri, campements de mineurs non accompagnés",
+        "en": "Street: 3,857 people without shelter, unaccompanied-minor camps",
+        "es": "Calle: 3.857 personas sin techo, campamentos de menores no acompañados"
+      },
+      {
+        "fr": "Étudiants : mieux couverts qu'ailleurs (sièges de Linkee, Cop1, AGORAé)",
+        "en": "Students: better covered than elsewhere (Linkee, Cop1, AGORAé headquarters)",
+        "es": "Estudiantes: mejor cubiertos que en otros lugares (sedes de Linkee, Cop1, AGORAé)"
+      },
+      {
+        "fr": "Aînés : isolement estival récurrent, peu de dispositifs dédiés",
+        "en": "Elderly: recurring summer isolation, few dedicated schemes",
+        "es": "Mayores: aislamiento recurrente en verano, pocos dispositivos propios"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Portes du 18e / 19e"
+      },
+      {
+        "name": "Quartiers nord-est"
+      }
+    ]
+  },
+  {
+    "code": "91",
+    "name": "Essonne",
+    "poverty_rate": 15.4,
+    "summer_centres": 0,
+    "need": {
+      "fr": "Poches extrêmes au nord (Grigny — 44,9 % de pauvreté en 2023, parmi les deux communes les plus pauvres de la région —, Corbeil-Essonnes, Évry, Ris-Orangis) ; 42 % de la population en communes fragiles ; sud rural isolé de l'aide.",
+      "en": "Extreme pockets in the north (Grigny — 44.9% poverty in 2023, one of the region's two poorest communes —, Corbeil-Essonnes, Évry, Ris-Orangis); 42% of the population in fragile communes; rural south isolated from aid.",
+      "es": "Bolsas extremas en el norte (Grigny — 44,9 % de pobreza en 2023, uno de los dos municipios más pobres de la región —, Corbeil-Essonnes, Évry, Ris-Orangis); el 42 % de la población en municipios frágiles; sur rural aislado de la ayuda."
+    },
+    "available": [
+      {
+        "fr": "44 associations conventionnées BAPIF, dont 25 épiceries sociales",
+        "en": "44 BAPIF-agreed associations, including 25 social groceries",
+        "es": "44 asociaciones convenidas con el BAPIF, de ellas 25 tiendas sociales"
+      },
+      {
+        "fr": "Réseaux nationaux présents dans les villes du nord",
+        "en": "National networks present in the northern towns",
+        "es": "Redes nacionales presentes en las ciudades del norte"
+      },
+      {
+        "fr": "CCAS de Grand Paris Sud actifs",
+        "en": "Active Grand Paris Sud CCAS",
+        "es": "CCAS de Grand Paris Sud activos"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Zéro centre d'été malgré Grigny et les Tarterêts",
+        "en": "Zero summer centres despite Grigny and Les Tarterêts",
+        "es": "Ningún centro de verano pese a Grigny y Les Tarterêts"
+      },
+      {
+        "fr": "Distribution mobile pour le Sud-Essonne rural",
+        "en": "Mobile distribution for the rural Sud-Essonne",
+        "es": "Distribución móvil para el Sud-Essonne rural"
+      },
+      {
+        "fr": "Aide étudiante autour d'Évry et de Saclay",
+        "en": "Student aid around Évry and Saclay",
+        "es": "Ayuda estudiantil en torno a Évry y Saclay"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Logement : copropriétés dégradées emblématiques (Grigny 2), rénovation urbaine lourde",
+        "en": "Housing: emblematic degraded co-ownerships (Grigny 2), heavy urban renewal",
+        "es": "Vivienda: copropiedades degradadas emblemáticas (Grigny 2), fuerte renovación urbana"
+      },
+      {
+        "fr": "Étudiants : Évry et Saclay nettement sous-couverts",
+        "en": "Students: Évry and Saclay clearly under-covered",
+        "es": "Estudiantes: Évry y Saclay claramente poco cubiertos"
+      },
+      {
+        "fr": "Rural : le sud du département loin de tous les services, pas seulement alimentaires",
+        "en": "Rural: the department's south far from all services, not just food",
+        "es": "Rural: el sur del departamento lejos de todos los servicios, no solo de la ayuda alimentaria"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "La Grande Borne (Grigny)",
+        "rate": "max ÎDF"
+      },
+      {
+        "name": "Les Tarterêts (Corbeil-Essonnes)"
+      },
+      {
+        "name": "Les Pyramides (Évry)"
+      }
+    ]
+  },
+  {
+    "code": "92",
+    "name": "Hauts-de-Seine",
+    "poverty_rate": 13.5,
+    "summer_centres": 1,
+    "need": {
+      "fr": "Besoin globalement plus faible mais poches réelles (Nanterre, Gennevilliers, Villeneuve-la-Garenne, Bagneux) ; les Restos 92 ont réduit leurs bénéficiaires d'environ 15 % faute de moyens.",
+      "en": "Lower overall need but real pockets (Nanterre, Gennevilliers, Villeneuve-la-Garenne, Bagneux); Restos 92 cut beneficiaries by ~15% for lack of means.",
+      "es": "Necesidad global menor, pero con bolsas reales (Nanterre, Gennevilliers, Villeneuve-la-Garenne, Bagneux); Restos 92 redujo sus beneficiarios en ~15 % por falta de medios."
+    },
+    "available": [
+      {
+        "fr": "Centre d'été ASA à Colombes (le seul du département)",
+        "en": "ASA summer centre in Colombes (the department's only one)",
+        "es": "Centro de verano ASA en Colombes (el único del departamento)"
+      },
+      {
+        "fr": "360 000 €+ de subventions départementales anti-précarité alimentaire",
+        "en": "€360,000+ departmental anti-food-precarity subsidies",
+        "es": "Más de 360.000 € de subvenciones departamentales contra la precariedad alimentaria"
+      },
+      {
+        "fr": "Réseaux nationaux présents",
+        "en": "National networks present",
+        "es": "Redes nacionales presentes"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Continuité estivale au nord du département",
+        "en": "Summer continuity in the department's north",
+        "es": "Continuidad en verano en el norte del departamento"
+      },
+      {
+        "fr": "Capacité d'accueil en baisse (restrictions budgétaires des Restos)",
+        "en": "Shrinking intake capacity (Restos budget cuts)",
+        "es": "Capacidad de atención en descenso (recortes presupuestarios de Restos)"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Logement : poches de mal-logement au nord (Villeneuve-la-Garenne, Gennevilliers)",
+        "en": "Housing: pockets of bad housing in the north (Villeneuve-la-Garenne, Gennevilliers)",
+        "es": "Vivienda: bolsas de vivienda precaria en el norte (Villeneuve-la-Garenne, Gennevilliers)"
+      },
+      {
+        "fr": "Jeunesse / emploi : insertion des jeunes de QPV (Bagneux, Nanterre)",
+        "en": "Youth / employment: QPV youth insertion (Bagneux, Nanterre)",
+        "es": "Juventud / empleo: inserción de los jóvenes de los QPV (Bagneux, Nanterre)"
+      },
+      {
+        "fr": "Couverture globalement meilleure : priorité faible pour un nouvel entrant",
+        "en": "Overall better coverage: low priority for a new entrant",
+        "es": "Cobertura globalmente mejor: prioridad baja para una nueva entidad"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Petit Nanterre"
+      },
+      {
+        "name": "Luth (Gennevilliers)"
+      },
+      {
+        "name": "Cité des Musiciens (Bagneux)"
+      }
+    ]
+  },
+  {
+    "code": "77",
+    "name": "Seine-et-Marne",
+    "poverty_rate": 13.6,
+    "summer_centres": 0,
+    "need": {
+      "fr": "Le désert alimentaire de la région : 40 % des communes à risque santé-alimentation ; est du département à plus de 7 km d'un point d'aide ; QPV urbains sévères (Surville 57 %, Champbenoist 50 %, Meaux, Melun).",
+      "en": "The region's food desert: 40% of communes at health-and-food risk; the department's east over 7 km from an aid point; severe urban QPVs (Surville 57%, Champbenoist 50%, Meaux, Melun).",
+      "es": "El desierto alimentario de la región: el 40 % de los municipios con riesgo de salud y alimentación; el este del departamento a más de 7 km de un punto de ayuda; QPV urbanos severos (Surville 57 %, Champbenoist 50 %, Meaux, Melun)."
+    },
+    "available": [
+      {
+        "fr": "Restos du Cœur 77 : 36 centres à l'année, 1 100 bénévoles",
+        "en": "Restos du Cœur 77: 36 year-round centres, 1,100 volunteers",
+        "es": "Restos du Cœur 77: 36 centros todo el año, 1.100 voluntarios"
+      },
+      {
+        "fr": "Réseaux caritatifs dans les villes principales",
+        "en": "Charitable networks in the main towns",
+        "es": "Redes caritativas en las ciudades principales"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Zéro centre d'été",
+        "en": "Zero summer centres",
+        "es": "Ningún centro de verano"
+      },
+      {
+        "fr": "Logistique et stockage alimentaires insuffisants (constat DRIHL)",
+        "en": "Insufficient food logistics and storage (DRIHL finding)",
+        "es": "Logística y almacenamiento alimentarios insuficientes (constatación de la DRIHL)"
+      },
+      {
+        "fr": "Distribution itinérante pour l'est rural (Provins–Bray, Nemours)",
+        "en": "Mobile distribution for the rural east (Provins–Bray, Nemours)",
+        "es": "Distribución itinerante para el este rural (Provins–Bray, Nemours)"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Ruralité : éloignement de tous les services (santé, emploi, numérique), pas seulement de l'aide alimentaire",
+        "en": "Rurality: distance from all services (health, employment, digital), not just food aid",
+        "es": "Ruralidad: lejanía de todos los servicios (salud, empleo, digital), no solo de la ayuda alimentaria"
+      },
+      {
+        "fr": "Jeunesse : décrochage élevé dans les QPV de Meaux, Melun, Montereau",
+        "en": "Youth: high school-leaving in the Meaux, Melun and Montereau QPVs",
+        "es": "Juventud: alto abandono escolar en los QPV de Meaux, Melun y Montereau"
+      },
+      {
+        "fr": "Numérique : zones blanches de médiation numérique dans l'est du département",
+        "en": "Digital: digital-mediation white zones in the department's east",
+        "es": "Digital: zonas sin mediación digital en el este del departamento"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Surville (Montereau)",
+        "rate": "≈57 %"
+      },
+      {
+        "name": "Champbenoist (Provins)",
+        "rate": "≈50 %"
+      },
+      {
+        "name": "Les Fougères (Avon)",
+        "rate": "≈47 %"
+      },
+      {
+        "name": "Beauval-Dunant (Meaux)",
+        "rate": "≈40 %"
+      }
+    ]
+  },
+  {
+    "code": "78",
+    "name": "Yvelines",
+    "poverty_rate": 11.6,
+    "summer_centres": 0,
+    "need": {
+      "fr": "Taux le plus bas de la région, mais 12 QPV concentrés dans la vallée de la Seine (~64 000 habitants, pauvreté triple de la moyenne locale) : Mantes-la-Jolie, Mantes-la-Ville, Les Mureaux, Chanteloup, Trappes, Limay.",
+      "en": "The region's lowest rate, but 12 QPVs concentrated in the Seine valley (~64,000 residents, poverty triple the local average): Mantes-la-Jolie, Mantes-la-Ville, Les Mureaux, Chanteloup, Trappes, Limay.",
+      "es": "La tasa más baja de la región, pero 12 QPV concentrados en el valle del Sena (~64.000 habitantes, pobreza triple de la media local): Mantes-la-Jolie, Mantes-la-Ville, Les Mureaux, Chanteloup, Trappes, Limay."
+    },
+    "available": [
+      {
+        "fr": "Réseaux nationaux dans les villes de la vallée",
+        "en": "National networks in the valley towns",
+        "es": "Redes nacionales en las ciudades del valle"
+      },
+      {
+        "fr": "Sites ANRU d'intérêt national (Val Fourré, Cinq Quartiers)",
+        "en": "National-interest ANRU renewal sites (Val Fourré, Cinq Quartiers)",
+        "es": "Proyectos ANRU de interés nacional (Val Fourré, Cinq Quartiers)"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Zéro centre d'été pour tout le pôle mantois",
+        "en": "Zero summer centres for the whole Mantois cluster",
+        "es": "Ningún centro de verano para todo el polo de Mantes"
+      },
+      {
+        "fr": "Couverture du nord rural des Yvelines",
+        "en": "Coverage of the rural northern Yvelines",
+        "es": "Cobertura del norte rural de Yvelines"
+      }
+    ],
+    "beyond_food": [
+      {
+        "fr": "Logement : rénovation urbaine ANRU d'intérêt national en cours (Val Fourré, Cinq Quartiers)",
+        "en": "Housing: national-interest ANRU urban renewal under way (Val Fourré, Cinq Quartiers)",
+        "es": "Vivienda: renovación urbana ANRU de interés nacional en curso (Val Fourré, Cinq Quartiers)"
+      },
+      {
+        "fr": "Jeunesse : 12 QPV très jeunes, offre d'accompagnement scolaire mince",
+        "en": "Youth: 12 very young QPVs, thin tutoring offer",
+        "es": "Juventud: 12 QPV muy jóvenes, oferta de apoyo escolar escasa"
+      },
+      {
+        "fr": "Emploi : enclavement des QPV de la vallée de la Seine, mobilité difficile",
+        "en": "Employment: Seine-valley QPVs are isolated, mobility is hard",
+        "es": "Empleo: los QPV del valle del Sena están aislados, la movilidad es difícil"
+      }
+    ],
+    "hardest_hit": [
+      {
+        "name": "Val Fourré (Mantes-la-Jolie)",
+        "rate": "≈45 %"
+      },
+      {
+        "name": "Domaine de la Vallée (Mantes-la-Ville)",
+        "rate": "≈47 %"
+      },
+      {
+        "name": "Cinq Quartiers (Les Mureaux)",
+        "rate": "≈41 %"
+      },
+      {
+        "name": "Centre-Sud (Limay)",
+        "rate": "≈42 %"
+      }
+    ]
+  }
+]

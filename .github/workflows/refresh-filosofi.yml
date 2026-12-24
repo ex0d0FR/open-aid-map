@@ -1,0 +1,31 @@
+name: Refresh Filosofi
+# Opens a pull request when Insee's poverty rates on data.gouv.fr change. A person reviews and merges it.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * 1"   # Mondays 05:23 UTC
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: node scripts/refresh-filosofi.mjs --write
+      - run: npm run build
+      - name: Open a pull request if anything changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/filosofi-refresh
+          commit-message: "data: refresh Insee Filosofi poverty rates"
+          title: "Données : mise à jour des taux de pauvreté (Insee Filosofi)"
+          body-path: refresh-report.md
+          labels: data-release
+          add-paths: |
+            data/*.json
+            site/data/*
+            dist/index.html

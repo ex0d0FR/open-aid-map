@@ -1,0 +1,20 @@
+{
+  "$id": "territory.schema.json",
+  "title": "Territory settings — the one file to change when you reuse the map elsewhere",
+  "type": "object",
+  "required": ["id", "name", "languages", "default_language", "home", "map", "indicators"],
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"$ref": "i18n.schema.json"},
+    "site_title": {"type": "string"},
+    "languages": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "default_language": {"type": "string"},
+    "home": {"type": "object", "required": ["dept"], "properties": {"dept": {"type": "string"}, "commune": {"type": "string"}}},
+    "map": {"type": "object", "required": ["bounds"], "properties": {"bounds": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}}}}},
+    "indicators": {"type": "object", "required": ["poverty_rate"]},
+    "summer_centres_period": {"$ref": "i18n.schema.json"},
+    "contribute": {"type": "object", "properties": {"repo": {"type": "string", "pattern": "^$|^[\\w.-]+/[\\w.-]+$"}, "email": {"type": "string"}}},
+    "watch": {"type": "array", "items": {"type": "object", "required": ["id", "label"], "properties": {
+      "id": {"type": "string"}, "label": {"type": "string"}, "datagouv_dataset": {"type": "string"}, "url": {"type": "string"}, "feeds": {"type": "array"}, "seen": {"type": ["string", "null"]}}}}
+  }
+}

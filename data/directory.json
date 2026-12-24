@@ -1,0 +1,893 @@
+{
+  "entries": [
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "association",
+      "name": "Restos du Cœur",
+      "address": "133 rue de Verdun",
+      "description": {
+        "fr": "Aide alimentaire — fermé l'été (11 juil.–23 août 2026)",
+        "en": "Food aid — closed in summer (11 Jul–23 Aug 2026)",
+        "es": "Ayuda alimentaria — cerrado en verano (11 jul.–23 ago. 2026)"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-restos-du-c-ur"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "association",
+      "name": "Secours Catholique",
+      "address": "13 square Jean Goujon",
+      "description": {
+        "fr": "Accueil de jour mar. et ven. matin : café, douche, colis, domiciliation",
+        "en": "Day centre Tue and Fri mornings: coffee, shower, food parcel, postal address",
+        "es": "Centro de día mar. y vie. por la mañana: café, ducha, paquete de alimentos, domiciliación"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-secours-catholique"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "association",
+      "name": "Secours Populaire",
+      "address": "4 rue Danièle Casanova",
+      "description": {
+        "fr": "Aide alimentaire le vendredi matin",
+        "en": "Food aid on Friday mornings",
+        "es": "Ayuda alimentaria los viernes por la mañana"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-secours-populaire"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "association",
+      "name": "Croix-Rouge — unité Bry-Villiers-Champigny",
+      "address": "12 rue Marthe Debaize, Villiers-sur-Marne",
+      "description": {
+        "fr": "Maraudes, aide alimentaire, secourisme",
+        "en": "Street outreach, food aid, first aid",
+        "es": "Rondas de calle, ayuda alimentaria, primeros auxilios"
+      },
+      "website": "https://www.croix-rouge.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-croix-rouge-unite-bry-villiers-champigny"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "public_service",
+      "name": "CCAS de Champigny-sur-Marne",
+      "address": "14 rue Louis Talamoni · 01 45 16 40 00",
+      "description": {
+        "fr": "Aides sociales de la mairie, domiciliation, épicerie solidaire financée",
+        "en": "Town-hall social services, postal address, funded solidarity grocery",
+        "es": "Servicios sociales del ayuntamiento, domiciliación, tienda solidaria financiada"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-ccas-de-champigny-sur-marne"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "public_service",
+      "name": "France Services",
+      "address": "95 av. de la République",
+      "description": {
+        "fr": "Aide aux démarches (CAF, impôts, santé…), du mardi au samedi",
+        "en": "Help with procedures (CAF, tax, health…), Tuesday to Saturday",
+        "es": "Ayuda con trámites (CAF, impuestos, salud…), de martes a sábado"
+      },
+      "website": "https://www.france-services.gouv.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-france-services"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "public_service",
+      "name": "Maison de Justice et du Droit",
+      "address": "15 rue Albert-Thomas",
+      "description": {
+        "fr": "Écrivain public, Défenseur des droits, CIDFF, Crésus (surendettement)",
+        "en": "Public letter-writer, rights defender, CIDFF, Crésus (debt advice)",
+        "es": "Escribiente público, Defensor de Derechos, CIDFF, Crésus (deudas)"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-maison-de-justice-et-du-droit"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "public_service",
+      "name": "MPT Joséphine-Baker",
+      "address": "6 place Rodin (Bois l'Abbé)",
+      "description": {
+        "fr": "Centre social, écrivain public",
+        "en": "Community centre, public letter-writer",
+        "es": "Centro social, escribiente público"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-mpt-josephine-baker"
+    },
+    {
+      "scope": "commune",
+      "commune": "Champigny-sur-Marne",
+      "type": "public_service",
+      "name": "MPT Youri-Gagarine",
+      "address": "6 av. du 11 novembre 1918 (Mordacs)",
+      "description": {
+        "fr": "Centre social, repas solidaires, horaires réduits l'été",
+        "en": "Community centre, solidarity meals, reduced summer hours",
+        "es": "Centro social, comidas solidarias, horario reducido en verano"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "champigny-sur-marne-mpt-youri-gagarine"
+    },
+    {
+      "scope": "commune",
+      "commune": "Créteil",
+      "type": "association",
+      "name": "Août Secours Alimentaire — centre de Créteil",
+      "description": {
+        "fr": "Distribution alimentaire l'été",
+        "en": "Summer food distribution",
+        "es": "Distribución alimentaria en verano"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "creteil-aout-secours-alimentaire-centre-de-creteil"
+    },
+    {
+      "scope": "commune",
+      "commune": "Créteil",
+      "type": "association",
+      "name": "Groupe SOS — programme AGIR",
+      "address": "11 rue Olof Palme",
+      "description": {
+        "fr": "Accompagnement des réfugiés (logement, emploi, droits)",
+        "en": "Support for refugees (housing, jobs, rights)",
+        "es": "Acompañamiento de refugiados (vivienda, empleo, derechos)"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "creteil-groupe-sos-programme-agir"
+    },
+    {
+      "scope": "commune",
+      "commune": "Créteil",
+      "type": "association",
+      "name": "Entraide protestante — ATFPO",
+      "address": "30 av. de la France Libre",
+      "description": {
+        "fr": "Protection des adultes vulnérables",
+        "en": "Protection of vulnerable adults",
+        "es": "Protección de adultos vulnerables"
+      },
+      "website": "https://fep.asso.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "creteil-entraide-protestante-atfpo"
+    },
+    {
+      "scope": "commune",
+      "commune": "Créteil",
+      "type": "public_service",
+      "name": "UPEC — paniers solidaires",
+      "description": {
+        "fr": "Paniers alimentaires pour les étudiants",
+        "en": "Food baskets for students",
+        "es": "Cestas de alimentos para estudiantes"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "creteil-upec-paniers-solidaires"
+    },
+    {
+      "scope": "department",
+      "dept": "75",
+      "type": "association",
+      "name": "Restos du Cœur — Paris",
+      "description": {
+        "fr": "Aide alimentaire, accompagnement",
+        "en": "Food aid, support",
+        "es": "Ayuda alimentaria, acompañamiento"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "75-restos-du-c-ur-paris"
+    },
+    {
+      "scope": "department",
+      "dept": "75",
+      "type": "association",
+      "name": "Armée du Salut",
+      "description": {
+        "fr": "Hébergement, accueils de jour, aide alimentaire",
+        "en": "Shelter, day centres, food aid",
+        "es": "Alojamiento, centros de día, ayuda alimentaria"
+      },
+      "website": "https://www.armeedusalut.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "75-armee-du-salut"
+    },
+    {
+      "scope": "department",
+      "dept": "75",
+      "type": "association",
+      "name": "Ordre de Malte France",
+      "description": {
+        "fr": "Maraudes, accueil des personnes sans abri",
+        "en": "Street outreach, support for homeless people",
+        "es": "Rondas de calle, acogida de personas sin hogar"
+      },
+      "website": "https://www.ordredemaltefrance.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "75-ordre-de-malte-france"
+    },
+    {
+      "scope": "department",
+      "dept": "75",
+      "type": "association",
+      "name": "Utopia 56",
+      "description": {
+        "fr": "Soutien aux personnes exilées et aux mineurs isolés",
+        "en": "Support for exiles and unaccompanied minors",
+        "es": "Apoyo a personas exiliadas y menores no acompañados"
+      },
+      "website": "https://utopia56.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "75-utopia-56"
+    },
+    {
+      "scope": "department",
+      "dept": "77",
+      "type": "association",
+      "name": "Restos du Cœur — Seine-et-Marne",
+      "description": {
+        "fr": "36 centres ouverts toute l'année",
+        "en": "36 centres open all year",
+        "es": "36 centros abiertos todo el año"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "77-restos-du-c-ur-seine-et-marne"
+    },
+    {
+      "scope": "department",
+      "dept": "77",
+      "type": "association",
+      "name": "Secours Populaire",
+      "description": {
+        "fr": "Aide alimentaire, vacances, soutien scolaire",
+        "en": "Food aid, holidays, school support",
+        "es": "Ayuda alimentaria, vacaciones, apoyo escolar"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "77-secours-populaire"
+    },
+    {
+      "scope": "department",
+      "dept": "77",
+      "type": "association",
+      "name": "Secours Catholique",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "77-secours-catholique"
+    },
+    {
+      "scope": "department",
+      "dept": "77",
+      "type": "association",
+      "name": "Croix-Rouge",
+      "description": {
+        "fr": "Maraudes, aide alimentaire, secourisme",
+        "en": "Street outreach, food aid, first aid",
+        "es": "Rondas de calle, ayuda alimentaria, primeros auxilios"
+      },
+      "website": "https://www.croix-rouge.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "77-croix-rouge"
+    },
+    {
+      "scope": "department",
+      "dept": "78",
+      "type": "association",
+      "name": "Restos du Cœur — Yvelines",
+      "description": {
+        "fr": "Aide alimentaire, accompagnement",
+        "en": "Food aid, support",
+        "es": "Ayuda alimentaria, acompañamiento"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "78-restos-du-c-ur-yvelines"
+    },
+    {
+      "scope": "department",
+      "dept": "78",
+      "type": "association",
+      "name": "Secours Populaire",
+      "description": {
+        "fr": "Aide alimentaire, vacances, soutien scolaire",
+        "en": "Food aid, holidays, school support",
+        "es": "Ayuda alimentaria, vacaciones, apoyo escolar"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "78-secours-populaire"
+    },
+    {
+      "scope": "department",
+      "dept": "78",
+      "type": "association",
+      "name": "Secours Catholique",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "78-secours-catholique"
+    },
+    {
+      "scope": "department",
+      "dept": "78",
+      "type": "association",
+      "name": "Croix-Rouge",
+      "description": {
+        "fr": "Maraudes, aide alimentaire, secourisme",
+        "en": "Street outreach, food aid, first aid",
+        "es": "Rondas de calle, ayuda alimentaria, primeros auxilios"
+      },
+      "website": "https://www.croix-rouge.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "78-croix-rouge"
+    },
+    {
+      "scope": "department",
+      "dept": "91",
+      "type": "association",
+      "name": "Banque Alimentaire de Paris et d'Île-de-France",
+      "description": {
+        "fr": "44 associations partenaires dans l'Essonne, dont 25 épiceries sociales",
+        "en": "44 partner associations in Essonne, including 25 social groceries",
+        "es": "44 asociaciones asociadas en Essonne, de ellas 25 tiendas sociales"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "91-banque-alimentaire-de-paris-et-d-ile-de-france"
+    },
+    {
+      "scope": "department",
+      "dept": "91",
+      "type": "association",
+      "name": "Restos du Cœur — Essonne",
+      "description": {
+        "fr": "Aide alimentaire, accompagnement",
+        "en": "Food aid, support",
+        "es": "Ayuda alimentaria, acompañamiento"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "91-restos-du-c-ur-essonne"
+    },
+    {
+      "scope": "department",
+      "dept": "91",
+      "type": "association",
+      "name": "Secours Populaire",
+      "description": {
+        "fr": "Aide alimentaire, vacances, soutien scolaire",
+        "en": "Food aid, holidays, school support",
+        "es": "Ayuda alimentaria, vacaciones, apoyo escolar"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "91-secours-populaire"
+    },
+    {
+      "scope": "department",
+      "dept": "91",
+      "type": "association",
+      "name": "Secours Catholique",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "91-secours-catholique"
+    },
+    {
+      "scope": "department",
+      "dept": "92",
+      "type": "association",
+      "name": "Août Secours Alimentaire — Colombes",
+      "description": {
+        "fr": "Le seul centre d'été du département",
+        "en": "The department's only summer centre",
+        "es": "El único centro de verano del departamento"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "92-aout-secours-alimentaire-colombes"
+    },
+    {
+      "scope": "department",
+      "dept": "92",
+      "type": "association",
+      "name": "Restos du Cœur — Hauts-de-Seine",
+      "description": {
+        "fr": "Aide alimentaire, accompagnement",
+        "en": "Food aid, support",
+        "es": "Ayuda alimentaria, acompañamiento"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "92-restos-du-c-ur-hauts-de-seine"
+    },
+    {
+      "scope": "department",
+      "dept": "92",
+      "type": "association",
+      "name": "Secours Populaire",
+      "description": {
+        "fr": "Aide alimentaire, vacances, soutien scolaire",
+        "en": "Food aid, holidays, school support",
+        "es": "Ayuda alimentaria, vacaciones, apoyo escolar"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "92-secours-populaire"
+    },
+    {
+      "scope": "department",
+      "dept": "92",
+      "type": "association",
+      "name": "Secours Catholique",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "92-secours-catholique"
+    },
+    {
+      "scope": "department",
+      "dept": "93",
+      "type": "association",
+      "name": "Restos du Cœur — Seine-Saint-Denis",
+      "description": {
+        "fr": "≈ 35 000 personnes servies chaque semaine",
+        "en": "≈ 35,000 people served each week",
+        "es": "≈ 35.000 personas atendidas cada semana"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "93-restos-du-c-ur-seine-saint-denis"
+    },
+    {
+      "scope": "department",
+      "dept": "93",
+      "type": "association",
+      "name": "Secours Populaire",
+      "description": {
+        "fr": "Aide alimentaire, vacances, soutien scolaire",
+        "en": "Food aid, holidays, school support",
+        "es": "Ayuda alimentaria, vacaciones, apoyo escolar"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "93-secours-populaire"
+    },
+    {
+      "scope": "department",
+      "dept": "93",
+      "type": "association",
+      "name": "Secours Catholique",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "93-secours-catholique"
+    },
+    {
+      "scope": "department",
+      "dept": "93",
+      "type": "association",
+      "name": "Croix-Rouge",
+      "description": {
+        "fr": "Maraudes, aide alimentaire, secourisme",
+        "en": "Street outreach, food aid, first aid",
+        "es": "Rondas de calle, ayuda alimentaria, primeros auxilios"
+      },
+      "website": "https://www.croix-rouge.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "93-croix-rouge"
+    },
+    {
+      "scope": "department",
+      "dept": "93",
+      "type": "association",
+      "name": "Utopia 56 · Médecins du Monde",
+      "description": {
+        "fr": "Soutien aux personnes exilées, aux mineurs isolés et accès aux soins",
+        "en": "Support for exiles, unaccompanied minors and access to healthcare",
+        "es": "Apoyo a personas exiliadas, menores no acompañados y acceso a la salud"
+      },
+      "website": "https://www.medecinsdumonde.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "93-utopia-56-medecins-du-monde"
+    },
+    {
+      "scope": "department",
+      "dept": "94",
+      "type": "association",
+      "name": "Restos du Cœur — Val-de-Marne",
+      "description": {
+        "fr": "21 centres d'activité dans le département",
+        "en": "21 centres in the department",
+        "es": "21 centros en el departamento"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "94-restos-du-c-ur-val-de-marne"
+    },
+    {
+      "scope": "department",
+      "dept": "94",
+      "type": "association",
+      "name": "Banque Alimentaire de Paris et d'Île-de-France",
+      "address": "Arcueil",
+      "description": {
+        "fr": "Fournit les associations et les CCAS ; adhésion possible comme structure partenaire",
+        "en": "Supplies associations and CCAS; you can join as a partner structure",
+        "es": "Abastece a asociaciones y CCAS; se puede adherir como estructura asociada"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "94-banque-alimentaire-de-paris-et-d-ile-de-france"
+    },
+    {
+      "scope": "department",
+      "dept": "94",
+      "type": "association",
+      "name": "Secours Catholique — délégation du Val-de-Marne",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "94-secours-catholique-delegation-du-val-de-marne"
+    },
+    {
+      "scope": "department",
+      "dept": "94",
+      "type": "association",
+      "name": "France Terre d'Asile",
+      "description": {
+        "fr": "Accompagnement des mineurs non accompagnés et des demandeurs d'asile",
+        "en": "Support for unaccompanied minors and asylum seekers",
+        "es": "Acompañamiento de menores no acompañados y solicitantes de asilo"
+      },
+      "website": "https://www.france-terre-asile.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "94-france-terre-d-asile"
+    },
+    {
+      "scope": "department",
+      "dept": "95",
+      "type": "association",
+      "name": "ESPERER 95",
+      "description": {
+        "fr": "SIAO du département et carte de l'aide alimentaire",
+        "en": "The department's SIAO and food-aid map",
+        "es": "SIAO del departamento y mapa de la ayuda alimentaria"
+      },
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "95-esperer-95"
+    },
+    {
+      "scope": "department",
+      "dept": "95",
+      "type": "association",
+      "name": "Secours Populaire — fédération du Val-d'Oise",
+      "address": "Saint-Ouen-l'Aumône",
+      "description": {
+        "fr": "Aide alimentaire, vacances, soutien scolaire",
+        "en": "Food aid, holidays, school support",
+        "es": "Ayuda alimentaria, vacaciones, apoyo escolar"
+      },
+      "website": "https://www.secourspopulaire.fr",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "95-secours-populaire-federation-du-val-d-oise"
+    },
+    {
+      "scope": "department",
+      "dept": "95",
+      "type": "association",
+      "name": "Restos du Cœur — Val-d'Oise",
+      "description": {
+        "fr": "Centres à Argenteuil, Gonesse, Goussainville, Sarcelles, Persan…",
+        "en": "Centres in Argenteuil, Gonesse, Goussainville, Sarcelles, Persan…",
+        "es": "Centros en Argenteuil, Gonesse, Goussainville, Sarcelles, Persan…"
+      },
+      "website": "https://www.restosducoeur.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "95-restos-du-c-ur-val-d-oise"
+    },
+    {
+      "scope": "department",
+      "dept": "95",
+      "type": "association",
+      "name": "Secours Catholique",
+      "description": {
+        "fr": "Accueil, écoute, aide d'urgence, accompagnement des migrants",
+        "en": "Welcome, listening, emergency aid, support for migrants",
+        "es": "Acogida, escucha, ayuda de urgencia, acompañamiento a migrantes"
+      },
+      "website": "https://www.secours-catholique.org",
+      "checked": {
+        "date": "2026-12-19",
+        "how": "web"
+      },
+      "id": "95-secours-catholique"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "115",
+      "description": {
+        "fr": "Hébergement d'urgence — gratuit, 24 h/24",
+        "en": "Emergency shelter — free, 24/7",
+        "es": "Alojamiento de emergencia — gratuito, 24 h"
+      },
+      "id": "all-115"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "CCAS de {commune}",
+      "name_by_commune": {
+        "Paris": "CASVP — services sociaux de Paris"
+      },
+      "name_without_commune": {
+        "fr": "CCAS de chaque commune",
+        "en": "Each town's CCAS",
+        "es": "CCAS de cada municipio"
+      },
+      "skip_if_local": "CCAS",
+      "description": {
+        "fr": "Services sociaux de la mairie : aides, domiciliation, orientation",
+        "en": "Town-hall social services: aid, postal address, referrals",
+        "es": "Servicios sociales del ayuntamiento: ayudas, domiciliación, orientación"
+      },
+      "id": "all-ccas-de-commune"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "France Services",
+      "skip_if_local": "France Services",
+      "website": "https://www.france-services.gouv.fr",
+      "description": {
+        "fr": "Aide aux démarches CAF, impôts, santé, retraite — trouver le plus proche",
+        "en": "Help with CAF, tax, health and pension procedures — find the nearest",
+        "es": "Ayuda con trámites de CAF, impuestos, salud, jubilación — buscar el más cercano"
+      },
+      "id": "all-france-services"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "CAF ({dept})",
+      "website": "https://www.caf.fr",
+      "description": {
+        "fr": "Prestations familiales, RSA, aides au logement",
+        "en": "Family benefits, RSA, housing aid",
+        "es": "Prestaciones familiares, RSA, ayudas a la vivienda"
+      },
+      "id": "all-caf-dept"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "France Travail",
+      "website": "https://www.francetravail.fr",
+      "description": {
+        "fr": "Emploi, inscription, formations",
+        "en": "Jobs, registration, training",
+        "es": "Empleo, inscripción, formaciones"
+      },
+      "id": "all-france-travail"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "Point-justice",
+      "skip_if_local": "Maison de Justice",
+      "website": "https://www.justice.fr",
+      "description": {
+        "fr": "Information juridique gratuite, dont les Maisons de Justice et du Droit",
+        "en": "Free legal information, including Maisons de Justice et du Droit",
+        "es": "Información jurídica gratuita, incluidas las Maisons de Justice et du Droit"
+      },
+      "id": "all-point-justice"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "Défenseur des droits",
+      "website": "https://www.defenseurdesdroits.fr",
+      "description": {
+        "fr": "Recours gratuit : litige avec un service public, discrimination",
+        "en": "Free recourse: disputes with a public service, discrimination",
+        "es": "Recurso gratuito: litigio con un servicio público, discriminación"
+      },
+      "id": "all-defenseur-des-droits"
+    },
+    {
+      "scope": "everywhere",
+      "type": "public_service",
+      "name": "mesdroitssociaux.gouv.fr",
+      "website": "https://www.mesdroitssociaux.gouv.fr",
+      "description": {
+        "fr": "Simulateur officiel de vos droits sociaux",
+        "en": "Official simulator of your social rights",
+        "es": "Simulador oficial de sus derechos sociales"
+      },
+      "id": "all-mesdroitssociaux-gouv-fr"
+    }
+  ]
+}

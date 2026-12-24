@@ -1,0 +1,16 @@
+name: "Corriger une information / Correct a record"
+description: Horaires changés, structure fermée, mauvaise adresse… / Changed hours, closed organisation, wrong address…
+title: "[Correction] "
+labels: ["contribution", "correction"]
+body:
+  - type: input
+    id: place
+    attributes: { label: "Lieu ou fiche concernée / Place or record" }
+    validations: { required: true }
+  - type: textarea
+    id: description
+    attributes: { label: "Ce qui est faux, et la bonne information / What is wrong, and the right information" }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: "Comment le savez-vous ? / How do you know?" }

@@ -1,0 +1,658 @@
+[
+  {
+    "name": "Montereau-Fault-Yonne",
+    "insee": "77305",
+    "dept": "77",
+    "lat": 48.385,
+    "lon": 2.951,
+    "poverty_rate": 38
+  },
+  {
+    "name": "Provins",
+    "insee": "77379",
+    "dept": "77",
+    "lat": 48.56,
+    "lon": 3.299,
+    "poverty_rate": 28
+  },
+  {
+    "name": "Avon",
+    "insee": "77014",
+    "dept": "77",
+    "lat": 48.409,
+    "lon": 2.725,
+    "poverty_rate": 17
+  },
+  {
+    "name": "Le Mée-sur-Seine",
+    "insee": "77285",
+    "dept": "77",
+    "lat": 48.533,
+    "lon": 2.629,
+    "poverty_rate": 26
+  },
+  {
+    "name": "Meaux",
+    "insee": "77284",
+    "dept": "77",
+    "lat": 48.96,
+    "lon": 2.878,
+    "poverty_rate": 23.7
+  },
+  {
+    "name": "Mantes-la-Ville",
+    "insee": "78362",
+    "dept": "78",
+    "lat": 48.975,
+    "lon": 1.711,
+    "poverty_rate": 24.9
+  },
+  {
+    "name": "Mantes-la-Jolie",
+    "insee": "78361",
+    "dept": "78",
+    "lat": 48.99,
+    "lon": 1.717,
+    "poverty_rate": 33.4
+  },
+  {
+    "name": "Les Mureaux",
+    "insee": "78440",
+    "dept": "78",
+    "lat": 48.99,
+    "lon": 1.91,
+    "poverty_rate": 30.1
+  },
+  {
+    "name": "Grigny",
+    "insee": "91286",
+    "dept": "91",
+    "lat": 48.654,
+    "lon": 2.385,
+    "poverty_rate": 44.9
+  },
+  {
+    "name": "Corbeil-Essonnes",
+    "insee": "91174",
+    "dept": "91",
+    "lat": 48.613,
+    "lon": 2.482,
+    "poverty_rate": 29.1
+  },
+  {
+    "name": "Colombes",
+    "insee": "92025",
+    "dept": "92",
+    "lat": 48.923,
+    "lon": 2.252,
+    "poverty_rate": 18.6
+  },
+  {
+    "name": "Saint-Denis",
+    "insee": "93066",
+    "dept": "93",
+    "lat": 48.936,
+    "lon": 2.357,
+    "poverty_rate": 38.6,
+    "rough_sleepers": {
+      "count": 395,
+      "year": 2026
+    },
+    "needs": [
+      {
+        "fr": "Épicentre des campements de migrants et de mineurs non accompagnés",
+        "en": "Epicentre of migrant and unaccompanied-minor camps",
+        "es": "Epicentro de los campamentos de migrantes y de menores no acompañados"
+      }
+    ]
+  },
+  {
+    "name": "Pantin",
+    "insee": "93055",
+    "dept": "93",
+    "lat": 48.894,
+    "lon": 2.409,
+    "poverty_rate": 28.9,
+    "rough_sleepers": {
+      "count": 72,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Saint-Ouen",
+    "insee": "93070",
+    "dept": "93",
+    "lat": 48.912,
+    "lon": 2.334,
+    "poverty_rate": 26.9,
+    "rough_sleepers": {
+      "count": 113,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Bobigny",
+    "insee": "93008",
+    "dept": "93",
+    "lat": 48.908,
+    "lon": 2.439,
+    "poverty_rate": 37.9,
+    "rough_sleepers": {
+      "count": 87,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Noisy-le-Grand",
+    "insee": "93051",
+    "dept": "93",
+    "lat": 48.848,
+    "lon": 2.553,
+    "poverty_rate": 18.7,
+    "rough_sleepers": {
+      "count": 55,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Gagny",
+    "insee": "93032",
+    "dept": "93",
+    "lat": 48.883,
+    "lon": 2.534,
+    "poverty_rate": 18.8,
+    "rough_sleepers": {
+      "count": 36,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Rosny-sous-Bois",
+    "insee": "93064",
+    "dept": "93",
+    "lat": 48.874,
+    "lon": 2.486,
+    "poverty_rate": 22.5,
+    "rough_sleepers": {
+      "count": 31,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Aubervilliers",
+    "insee": "93001",
+    "dept": "93",
+    "lat": 48.914,
+    "lon": 2.382,
+    "poverty_rate": 42,
+    "rough_sleepers": {
+      "count": 26,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Sevran",
+    "insee": "93071",
+    "dept": "93",
+    "lat": 48.938,
+    "lon": 2.527,
+    "poverty_rate": 32.7,
+    "rough_sleepers": {
+      "count": 20,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Champigny-sur-Marne",
+    "insee": "94017",
+    "dept": "94",
+    "lat": 48.817,
+    "lon": 2.516,
+    "poverty_rate": 23.2,
+    "rough_sleepers": {
+      "count": null,
+      "year": 2026
+    },
+    "needs": [
+      {
+        "fr": "Cinq quartiers prioritaires : Le Bois l'Abbé ≈ 35–40 %, Les Mordacs 32 %, Quatre Cités 24 %, Le Plateau 23 % de pauvreté",
+        "en": "Five priority neighbourhoods: Le Bois l'Abbé ≈ 35–40%, Les Mordacs 32%, Quatre Cités 24%, Le Plateau 23% poverty",
+        "es": "Cinco barrios prioritarios: Le Bois l'Abbé ≈ 35–40 %, Les Mordacs 32 %, Quatre Cités 24 %, Le Plateau 23 % de pobreza"
+      },
+      {
+        "fr": "Arrivée de familles à faibles ressources : mères seules, jeunes, personnes sans papiers — logement, énergie, surendettement, ruptures de droits",
+        "en": "Low-income newcomers: single mothers, young people, undocumented people — housing, energy, debt, benefit cut-offs",
+        "es": "Llegada de familias con pocos recursos: madres solas, jóvenes, personas sin papeles — vivienda, energía, endeudamiento, cortes de prestaciones"
+      }
+    ],
+    "available": [
+      {
+        "fr": "Aide alimentaire à l'année : Restos du Cœur, Secours Populaire, Secours Catholique (accueil de jour)",
+        "en": "Year-round food aid: Restos du Cœur, Secours Populaire, Secours Catholique (day centre)",
+        "es": "Ayuda alimentaria todo el año: Restos du Cœur, Secours Populaire, Secours Catholique (centro de día)"
+      },
+      {
+        "fr": "Deux centres sociaux dans les quartiers prioritaires (Bois l'Abbé, Mordacs)",
+        "en": "Two community centres in the priority neighbourhoods (Bois l'Abbé, Mordacs)",
+        "es": "Dos centros sociales en los barrios prioritarios (Bois l'Abbé, Mordacs)"
+      },
+      {
+        "fr": "Accès au droit en journée : France Services, Maison de Justice et du Droit, écrivains publics municipaux",
+        "en": "Daytime access to rights: France Services, Maison de Justice et du Droit, municipal letter-writers",
+        "es": "Acceso a derechos de día: France Services, Maison de Justice et du Droit, escribientes públicos municipales"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Aucun relais alimentaire en juillet–août",
+        "en": "No food relay in July–August",
+        "es": "Ningún relevo alimentario en julio–agosto"
+      },
+      {
+        "fr": "Pas d'épicerie solidaire permanente confirmée en ville",
+        "en": "No confirmed year-round solidarity grocery in town",
+        "es": "Ninguna tienda solidaria permanente confirmada en la ciudad"
+      },
+      {
+        "fr": "Aide aux démarches le soir et le week-end",
+        "en": "Help with procedures in the evening and at weekends",
+        "es": "Ayuda con trámites por la tarde y el fin de semana"
+      },
+      {
+        "fr": "Ni décompte ni maraude régulière du sans-abrisme",
+        "en": "No homelessness count or regular street outreach",
+        "es": "Ni recuento ni ronda de calle regular"
+      }
+    ],
+    "home": true
+  },
+  {
+    "name": "Villejuif",
+    "insee": "94076",
+    "dept": "94",
+    "lat": 48.792,
+    "lon": 2.363,
+    "poverty_rate": 22.8,
+    "rough_sleepers": {
+      "count": 12,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Créteil",
+    "insee": "94028",
+    "dept": "94",
+    "lat": 48.79,
+    "lon": 2.455,
+    "poverty_rate": 23.1,
+    "needs": [
+      {
+        "fr": "UPEC : ≈ 45 000 étudiants pour 646 logements Crous ; Créteil parmi les villes étudiantes les plus chères de France",
+        "en": "UPEC: ≈ 45,000 students for 646 Crous housing units; Créteil among France's most expensive student cities",
+        "es": "UPEC: ≈ 45.000 estudiantes para 646 alojamientos Crous; Créteil entre las ciudades universitarias más caras de Francia"
+      },
+      {
+        "fr": "Quartier prioritaire du Mont-Mesly",
+        "en": "Mont-Mesly priority neighbourhood",
+        "es": "Barrio prioritario de Mont-Mesly"
+      }
+    ],
+    "available": [
+      {
+        "fr": "Centre d'été Août Secours Alimentaire",
+        "en": "Août Secours Alimentaire summer centre",
+        "es": "Centro de verano Août Secours Alimentaire"
+      },
+      {
+        "fr": "Paniers solidaires de l'UPEC depuis 2020",
+        "en": "UPEC solidarity food baskets since 2020",
+        "es": "Cestas solidarias de la UPEC desde 2020"
+      }
+    ],
+    "missing": [
+      {
+        "fr": "Épicerie étudiante AGORAé toujours en projet",
+        "en": "AGORAé student grocery still at project stage",
+        "es": "Tienda estudiantil AGORAé aún en proyecto"
+      }
+    ],
+    "students": true
+  },
+  {
+    "name": "Alfortville",
+    "insee": "94002",
+    "dept": "94",
+    "lat": 48.805,
+    "lon": 2.42,
+    "poverty_rate": 22.8,
+    "rough_sleepers": {
+      "count": 6,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Le Kremlin-Bicêtre",
+    "insee": "94043",
+    "dept": "94",
+    "lat": 48.81,
+    "lon": 2.358,
+    "poverty_rate": 20,
+    "rough_sleepers": {
+      "count": 5,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Argenteuil",
+    "insee": "95018",
+    "dept": "95",
+    "lat": 48.947,
+    "lon": 2.248,
+    "poverty_rate": 29.8
+  },
+  {
+    "name": "Garges-lès-Gonesse",
+    "insee": "95268",
+    "dept": "95",
+    "lat": 48.972,
+    "lon": 2.4,
+    "poverty_rate": 40.8
+  },
+  {
+    "name": "Villiers-le-Bel",
+    "insee": "95680",
+    "dept": "95",
+    "lat": 49.009,
+    "lon": 2.391,
+    "poverty_rate": 39.4
+  },
+  {
+    "name": "Goussainville",
+    "insee": "95280",
+    "dept": "95",
+    "lat": 49.032,
+    "lon": 2.468,
+    "poverty_rate": 31.8
+  },
+  {
+    "name": "Paris",
+    "insee": "75056",
+    "dept": "75",
+    "lat": 48.857,
+    "lon": 2.352,
+    "poverty_rate": 16.8,
+    "rough_sleepers": {
+      "count": 3857,
+      "year": 2026
+    }
+  },
+  {
+    "name": "Sarcelles",
+    "insee": "95585",
+    "dept": "95",
+    "lat": 48.997,
+    "lon": 2.38,
+    "poverty_rate": 37.3
+  },
+  {
+    "name": "Cergy",
+    "insee": "95127",
+    "dept": "95",
+    "lat": 49.036,
+    "lon": 2.063,
+    "poverty_rate": 24.9,
+    "needs": [
+      {
+        "fr": "Ville universitaire où l'aide étudiante reste peu présente",
+        "en": "University town where student aid remains thin",
+        "es": "Ciudad universitaria donde la ayuda estudiantil sigue siendo escasa"
+      }
+    ],
+    "students": true
+  },
+  {
+    "name": "Gennevilliers",
+    "insee": "92036",
+    "dept": "92",
+    "lat": 48.933,
+    "lon": 2.293,
+    "poverty_rate": 31.1
+  },
+  {
+    "name": "Nanterre",
+    "insee": "92050",
+    "dept": "92",
+    "lat": 48.892,
+    "lon": 2.207,
+    "poverty_rate": 24.3,
+    "needs": [
+      {
+        "fr": "Université Paris-Nanterre : 18 % des étudiants interrogés en situation de précarité",
+        "en": "Paris-Nanterre University: 18% of surveyed students in precarity",
+        "es": "Universidad Paris-Nanterre: el 18 % de los estudiantes encuestados en situación de precariedad"
+      }
+    ],
+    "students": true
+  },
+  {
+    "name": "Villeneuve-la-Garenne",
+    "insee": "92078",
+    "dept": "92",
+    "lat": 48.936,
+    "lon": 2.326,
+    "poverty_rate": 28.4
+  },
+  {
+    "name": "Bagneux",
+    "insee": "92007",
+    "dept": "92",
+    "lat": 48.796,
+    "lon": 2.309,
+    "poverty_rate": 22.3
+  },
+  {
+    "name": "Évry-Courcouronnes",
+    "insee": "91228",
+    "dept": "91",
+    "lat": 48.629,
+    "lon": 2.441,
+    "poverty_rate": 28.6,
+    "needs": [
+      {
+        "fr": "Ville universitaire où l'aide étudiante reste peu présente",
+        "en": "University town where student aid remains thin",
+        "es": "Ciudad universitaria donde la ayuda estudiantil sigue siendo escasa"
+      }
+    ],
+    "students": true
+  },
+  {
+    "name": "Ris-Orangis",
+    "insee": "91521",
+    "dept": "91",
+    "lat": 48.653,
+    "lon": 2.413,
+    "poverty_rate": 26.7
+  },
+  {
+    "name": "Étampes",
+    "insee": "91223",
+    "dept": "91",
+    "lat": 48.434,
+    "lon": 2.161,
+    "poverty_rate": 22.4
+  },
+  {
+    "name": "Trappes",
+    "insee": "78621",
+    "dept": "78",
+    "lat": 48.775,
+    "lon": 2.002,
+    "poverty_rate": 29.5
+  },
+  {
+    "name": "Chanteloup-les-Vignes",
+    "insee": "78138",
+    "dept": "78",
+    "lat": 48.977,
+    "lon": 2.031,
+    "poverty_rate": 26
+  },
+  {
+    "name": "Limay",
+    "insee": "78335",
+    "dept": "78",
+    "lat": 48.995,
+    "lon": 1.737,
+    "poverty_rate": 24
+  },
+  {
+    "name": "Poissy",
+    "insee": "78498",
+    "dept": "78",
+    "lat": 48.929,
+    "lon": 2.046,
+    "poverty_rate": 18
+  },
+  {
+    "name": "Melun",
+    "insee": "77288",
+    "dept": "77",
+    "lat": 48.54,
+    "lon": 2.66,
+    "poverty_rate": 27.8
+  },
+  {
+    "name": "Chelles",
+    "insee": "77108",
+    "dept": "77",
+    "lat": 48.879,
+    "lon": 2.594,
+    "poverty_rate": 17.6
+  },
+  {
+    "name": "Nemours",
+    "insee": "77333",
+    "dept": "77",
+    "lat": 48.267,
+    "lon": 2.697,
+    "poverty_rate": 25
+  },
+  {
+    "name": "Coulommiers",
+    "insee": "77131",
+    "dept": "77",
+    "lat": 48.815,
+    "lon": 3.084,
+    "poverty_rate": 20
+  },
+  {
+    "name": "Clichy-sous-Bois",
+    "insee": "93014",
+    "dept": "93",
+    "lat": 48.91,
+    "lon": 2.546,
+    "poverty_rate": 45.4
+  },
+  {
+    "name": "Montfermeil",
+    "insee": "93047",
+    "dept": "93",
+    "lat": 48.898,
+    "lon": 2.567,
+    "poverty_rate": 26.3
+  },
+  {
+    "name": "Villetaneuse",
+    "insee": "93079",
+    "dept": "93",
+    "lat": 48.957,
+    "lon": 2.345,
+    "poverty_rate": 35,
+    "needs": [
+      {
+        "fr": "Campus universitaire en forte précarité : 1 500 boîtes de pâtes à prix réduit vendues chaque jour",
+        "en": "University campus in deep precarity: 1,500 discounted pasta boxes sold every day",
+        "es": "Campus universitario en gran precariedad: 1.500 cajas de pasta a precio reducido vendidas cada día"
+      }
+    ],
+    "students": true
+  },
+  {
+    "name": "Ivry-sur-Seine",
+    "insee": "94041",
+    "dept": "94",
+    "lat": 48.813,
+    "lon": 2.385,
+    "poverty_rate": 28
+  },
+  {
+    "name": "Vitry-sur-Seine",
+    "insee": "94081",
+    "dept": "94",
+    "lat": 48.787,
+    "lon": 2.392,
+    "poverty_rate": 27.5
+  },
+  {
+    "name": "Villeneuve-Saint-Georges",
+    "insee": "94078",
+    "dept": "94",
+    "lat": 48.733,
+    "lon": 2.449,
+    "poverty_rate": 34.7,
+    "needs": [
+      {
+        "fr": "Quartier Nord / Centre-Ville : ≈ 49 % de pauvreté, couverture associative plus mince",
+        "en": "Quartier Nord / Centre-Ville: ≈ 49% poverty, thinner association coverage",
+        "es": "Quartier Nord / Centre-Ville: ≈ 49 % de pobreza, cobertura asociativa más escasa"
+      }
+    ]
+  },
+  {
+    "name": "Bonneuil-sur-Marne",
+    "insee": "94011",
+    "dept": "94",
+    "lat": 48.77,
+    "lon": 2.488,
+    "poverty_rate": 25
+  },
+  {
+    "name": "Chennevières-sur-Marne",
+    "insee": "94019",
+    "dept": "94",
+    "lat": 48.798,
+    "lon": 2.534,
+    "poverty_rate": 18,
+    "needs": [
+      {
+        "fr": "Partage avec Champigny le quartier prioritaire du Bois l'Abbé",
+        "en": "Shares the Bois l'Abbé priority neighbourhood with Champigny",
+        "es": "Comparte con Champigny el barrio prioritario de Bois l'Abbé"
+      }
+    ]
+  },
+  {
+    "name": "Arcueil",
+    "insee": "94003",
+    "dept": "94",
+    "lat": 48.806,
+    "lon": 2.336,
+    "poverty_rate": 20.5,
+    "needs": [
+      {
+        "fr": "Siège de la Banque Alimentaire de Paris et d'Île-de-France",
+        "en": "Home of the Banque Alimentaire de Paris et d'Île-de-France food bank",
+        "es": "Sede del Banque Alimentaire de Paris et d'Île-de-France"
+      }
+    ]
+  },
+  {
+    "name": "Villiers-sur-Marne",
+    "insee": "94079",
+    "dept": "94",
+    "lat": 48.827,
+    "lon": 2.545,
+    "poverty_rate": 17.4
+  }
+]

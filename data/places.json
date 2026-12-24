@@ -1,0 +1,335 @@
+[
+  {
+    "id": "asa-saint-hippolyte",
+    "type": "summer_centre",
+    "name": "Saint-Hippolyte",
+    "area": "Paris 13e",
+    "lat": 48.8228,
+    "lon": 2.361
+  },
+  {
+    "id": "asa-saint-jean-baptiste-de-la-salle",
+    "type": "summer_centre",
+    "name": "Saint-Jean-Baptiste-de-la-Salle",
+    "area": "Paris 15e",
+    "lat": 48.8384,
+    "lon": 2.3062
+  },
+  {
+    "id": "asa-saint-lambert-de-vaugirard",
+    "type": "summer_centre",
+    "name": "Saint-Lambert-de-Vaugirard",
+    "area": "Paris 15e",
+    "lat": 48.8374,
+    "lon": 2.2958
+  },
+  {
+    "id": "asa-saint-joseph-des-epinettes",
+    "type": "summer_centre",
+    "name": "Saint-Joseph-des-Épinettes",
+    "area": "Paris 17e",
+    "lat": 48.8945,
+    "lon": 2.3236
+  },
+  {
+    "id": "asa-notre-dame-de-la-croix",
+    "type": "summer_centre",
+    "name": "Notre-Dame-de-la-Croix",
+    "area": "Paris 20e",
+    "lat": 48.8695,
+    "lon": 2.3858
+  },
+  {
+    "id": "asa-villejuif",
+    "type": "summer_centre",
+    "name": "Villejuif",
+    "area": "94",
+    "lat": 48.7922,
+    "lon": 2.3634
+  },
+  {
+    "id": "asa-creteil",
+    "type": "summer_centre",
+    "name": "Créteil",
+    "area": "94",
+    "lat": 48.7904,
+    "lon": 2.4556
+  },
+  {
+    "id": "asa-colombes",
+    "type": "summer_centre",
+    "name": "Colombes",
+    "area": "92",
+    "lat": 48.9226,
+    "lon": 2.2522
+  },
+  {
+    "id": "asa-pantin",
+    "type": "summer_centre",
+    "name": "Pantin",
+    "area": "93",
+    "lat": 48.8944,
+    "lon": 2.4093
+  },
+  {
+    "id": "qpv-surville",
+    "type": "priority_neighbourhood",
+    "name": "Surville",
+    "area": "Montereau-Fault-Yonne (77)",
+    "lat": 48.3915,
+    "lon": 2.9405,
+    "poverty_rate": 57,
+    "notes": [
+      {
+        "fr": "Couverture mince, aucun relais d'été, logistique alimentaire insuffisante dans le 77",
+        "en": "Thin coverage, no summer relay, insufficient food logistics in the 77",
+        "es": "Cobertura escasa, sin relevo de verano, logística alimentaria insuficiente en el 77"
+      }
+    ]
+  },
+  {
+    "id": "qpv-champbenoist",
+    "type": "priority_neighbourhood",
+    "name": "Champbenoist",
+    "area": "Provins (77)",
+    "lat": 48.5525,
+    "lon": 3.293,
+    "poverty_rate": 50,
+    "notes": [
+      {
+        "fr": "Frange rurale : plus de 7 km jusqu'à un point d'aide pour de nombreuses communes voisines",
+        "en": "Rural fringe: over 7 km to an aid point for many neighbouring communes",
+        "es": "Franja rural: más de 7 km hasta un punto de ayuda para muchos municipios vecinos"
+      }
+    ]
+  },
+  {
+    "id": "qpv-domaine-de-la-vallee",
+    "type": "priority_neighbourhood",
+    "name": "Domaine de la Vallée",
+    "area": "Mantes-la-Ville (78)",
+    "lat": 48.977,
+    "lon": 1.708,
+    "poverty_rate": 47,
+    "notes": [
+      {
+        "fr": "Pôle mantois : 12 QPV, ~64 000 habitants, aucun centre d'été",
+        "en": "Mantois cluster: 12 QPVs, ~64,000 residents, no summer centre",
+        "es": "Polo de Mantes: 12 QPV, ~64.000 habitantes, ningún centro de verano"
+      }
+    ]
+  },
+  {
+    "id": "qpv-les-fougeres",
+    "type": "priority_neighbourhood",
+    "name": "Les Fougères",
+    "area": "Avon (77)",
+    "lat": 48.412,
+    "lon": 2.725,
+    "poverty_rate": 47,
+    "notes": [
+      {
+        "fr": "Sud-est francilien peu couvert",
+        "en": "Under-covered south-east of the region",
+        "es": "Sureste de la región poco cubierto"
+      }
+    ]
+  },
+  {
+    "id": "qpv-val-fourre",
+    "type": "priority_neighbourhood",
+    "name": "Val Fourré",
+    "area": "Mantes-la-Jolie (78)",
+    "lat": 48.996,
+    "lon": 1.688,
+    "poverty_rate": 45,
+    "notes": [
+      {
+        "fr": "Réseaux présents à l'année, aucun relais en juillet–août ; site de rénovation urbaine ANRU d'intérêt national",
+        "en": "Year-round networks present, no July–August relay; national-interest ANRU urban renewal site",
+        "es": "Redes presentes todo el año, ningún relevo en julio–agosto; proyecto ANRU de renovación urbana de interés nacional"
+      }
+    ]
+  },
+  {
+    "id": "qpv-plateau-de-corbeil-plein-ciel",
+    "type": "priority_neighbourhood",
+    "name": "Plateau de Corbeil – Plein Ciel",
+    "area": "Le Mée-sur-Seine (77)",
+    "lat": 48.536,
+    "lon": 2.631,
+    "poverty_rate": 45,
+    "notes": [
+      {
+        "fr": "Besoin urbain dense, pas de centre d'été",
+        "en": "Dense urban need, no summer centre",
+        "es": "Necesidad urbana densa, sin centro de verano"
+      }
+    ]
+  },
+  {
+    "id": "qpv-champagne",
+    "type": "priority_neighbourhood",
+    "name": "Champagne",
+    "area": "Argenteuil (95)",
+    "lat": 48.942,
+    "lon": 2.229,
+    "poverty_rate": 43,
+    "notes": [
+      {
+        "fr": "Val-d'Oise : 2e taux de pauvreté de la région, aucun centre d'été",
+        "en": "Val-d'Oise: the region's 2nd-highest poverty, no summer centre",
+        "es": "Val-d'Oise: 2.ª tasa de pobreza de la región, ningún centro de verano"
+      }
+    ]
+  },
+  {
+    "id": "qpv-terres-de-garges",
+    "type": "priority_neighbourhood",
+    "name": "Terres de Garges",
+    "area": "Garges-lès-Gonesse (95)",
+    "lat": 48.974,
+    "lon": 2.398,
+    "poverty_rate": 42,
+    "notes": [
+      {
+        "fr": "Forte concentration d'hôtels sociaux dans le département",
+        "en": "Heavy concentration of social hotels in the department",
+        "es": "Fuerte concentración de hoteles sociales en el departamento"
+      }
+    ]
+  },
+  {
+    "id": "qpv-cinq-quartiers",
+    "type": "priority_neighbourhood",
+    "name": "Cinq Quartiers",
+    "area": "Les Mureaux (78)",
+    "lat": 48.987,
+    "lon": 1.92,
+    "poverty_rate": 41,
+    "notes": [
+      {
+        "fr": "Site de rénovation urbaine ANRU d'intérêt national",
+        "en": "National-interest ANRU urban renewal site",
+        "es": "Proyecto ANRU de renovación urbana de interés nacional"
+      }
+    ]
+  },
+  {
+    "id": "qpv-village-puits-la-marliere",
+    "type": "priority_neighbourhood",
+    "name": "Village – Puits-la-Marlière",
+    "area": "Villiers-le-Bel (95)",
+    "lat": 49.008,
+    "lon": 2.395,
+    "poverty_rate": 40
+  },
+  {
+    "id": "qpv-grandes-bornes",
+    "type": "priority_neighbourhood",
+    "name": "Grandes Bornes",
+    "area": "Goussainville (95)",
+    "lat": 49.025,
+    "lon": 2.46,
+    "poverty_rate": 40
+  },
+  {
+    "id": "qpv-beauval-dunant",
+    "type": "priority_neighbourhood",
+    "name": "Beauval-Dunant",
+    "area": "Meaux (77)",
+    "lat": 48.965,
+    "lon": 2.897,
+    "poverty_rate": 40
+  },
+  {
+    "id": "qpv-la-grande-borne",
+    "type": "priority_neighbourhood",
+    "name": "La Grande Borne",
+    "area": "Grigny (91)",
+    "lat": 48.648,
+    "lon": 2.387,
+    "poverty_rate": null,
+    "notes": [
+      {
+        "fr": "Grigny : 44,9 % de pauvreté en 2023, parmi les deux communes les plus pauvres d'Île-de-France ; aide présente à l'année, absente l'été",
+        "en": "Grigny: 44.9% poverty in 2023, one of the two poorest communes in Île-de-France; aid present all year, absent in summer",
+        "es": "Grigny: 44,9 % de pobreza en 2023, uno de los dos municipios más pobres de Île-de-France; ayuda presente todo el año, ausente en verano"
+      }
+    ]
+  },
+  {
+    "id": "qpv-les-tarterets",
+    "type": "priority_neighbourhood",
+    "name": "Les Tarterêts",
+    "area": "Corbeil-Essonnes (91)",
+    "lat": 48.618,
+    "lon": 2.463,
+    "poverty_rate": null,
+    "notes": [
+      {
+        "fr": "Quartier prioritaire parmi les plus sévères de l'Essonne ; aucun centre d'été dans le département",
+        "en": "One of Essonne's most severe priority neighbourhoods; no summer centre in the department",
+        "es": "Uno de los barrios prioritarios más severos de Essonne; ningún centro de verano en el departamento"
+      }
+    ]
+  },
+  {
+    "id": "qpv-franc-moisin",
+    "type": "priority_neighbourhood",
+    "name": "Franc-Moisin",
+    "area": "Saint-Denis (93)",
+    "lat": 48.93,
+    "lon": 2.364,
+    "poverty_rate": null,
+    "notes": [
+      {
+        "fr": "Saint-Denis : 395 personnes comptées à la rue en janvier 2026, campements récurrents",
+        "en": "Saint-Denis: 395 people counted sleeping rough in January 2026, recurring camps",
+        "es": "Saint-Denis: 395 personas contadas en la calle en enero de 2026, campamentos recurrentes"
+      }
+    ]
+  },
+  {
+    "id": "qpv-le-bois-l-abbe",
+    "type": "priority_neighbourhood",
+    "name": "Le Bois l'Abbé",
+    "area": "Champigny-sur-Marne (94)",
+    "lat": 48.8075,
+    "lon": 2.545,
+    "poverty_rate": 35,
+    "notes": [
+      {
+        "fr": "Restos du Cœur fermés du 11 juil. au 23 août 2026 ; relais d'été les plus proches à Créteil et Villejuif",
+        "en": "Restos du Cœur closed 11 Jul–23 Aug 2026; nearest summer relays in Créteil and Villejuif",
+        "es": "Restos du Cœur cerrado del 11 de jul. al 23 de ago. de 2026; los relevos de verano más cercanos están en Créteil y Villejuif"
+      },
+      {
+        "fr": "≈ 11 900 habitants (avec Chennevières), ≈ 34 % de chômage, ≈ 81 % de locataires",
+        "en": "≈ 11,900 residents (with Chennevières), ≈ 34% unemployment, ≈ 81% tenants",
+        "es": "≈ 11.900 habitantes (con Chennevières), ≈ 34 % de desempleo, ≈ 81 % de inquilinos"
+      }
+    ]
+  },
+  {
+    "id": "qpv-les-mordacs",
+    "type": "priority_neighbourhood",
+    "name": "Les Mordacs",
+    "area": "Champigny-sur-Marne (94)",
+    "lat": 48.808,
+    "lon": 2.53,
+    "poverty_rate": 32,
+    "notes": [
+      {
+        "fr": "Restos du Cœur fermés du 11 juil. au 23 août 2026 ; centre social aux horaires réduits l'été",
+        "en": "Restos du Cœur closed 11 Jul–23 Aug 2026; community centre on reduced summer hours",
+        "es": "Restos du Cœur cerrado del 11 de jul. al 23 de ago. de 2026; centro social con horario reducido en verano"
+      },
+      {
+        "fr": "≈ 6 700 habitants ; revenu moyen ≈ 13 100 € par personne et par an",
+        "en": "≈ 6,700 residents; average income ≈ €13,100 per person per year",
+        "es": "≈ 6.700 habitantes; ingreso medio ≈ 13.100 € por persona y año"
+      }
+    ]
+  }
+]

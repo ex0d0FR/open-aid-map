@@ -1,0 +1,21 @@
+{
+  "name": "open-aid-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open, multilingual map of humanitarian needs, existing aid and gaps — built for churches, associations and public services. First territory: Île-de-France.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "refresh:filosofi": "node scripts/refresh-filosofi.mjs",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "wrangler": "^4.177.0"
+  },
+  "engines": { "node": ">=20" }
+}

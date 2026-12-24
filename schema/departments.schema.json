@@ -1,0 +1,22 @@
+{
+  "$id": "departments.schema.json",
+  "title": "Departments (or the territory's top-level areas)",
+  "type": "array", "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["code", "name", "poverty_rate", "summer_centres", "need", "available", "missing"],
+    "additionalProperties": false,
+    "properties": {
+      "code": {"type": "string", "pattern": "^[0-9A-Za-z]{1,5}$"},
+      "name": {"type": "string", "minLength": 1},
+      "poverty_rate": {"type": "number", "minimum": 0, "maximum": 100},
+      "summer_centres": {"type": "integer", "minimum": 0},
+      "need": {"$ref": "i18n.schema.json"},
+      "available": {"type": "array", "items": {"$ref": "i18n.schema.json"}},
+      "missing": {"type": "array", "items": {"$ref": "i18n.schema.json"}},
+      "beyond_food": {"type": "array", "items": {"$ref": "i18n.schema.json"}},
+      "hardest_hit": {"type": "array", "items": {"type": "object", "required": ["name"], "additionalProperties": false,
+        "properties": {"name": {"type": "string"}, "rate": {"type": "string"}}}}
+    }
+  }
+}

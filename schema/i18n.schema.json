@@ -1,0 +1,8 @@
+{
+  "$id": "i18n.schema.json",
+  "title": "Text in the site's languages",
+  "type": "object",
+  "required": ["fr"],
+  "properties": { "fr": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}, "es": {"type": "string", "minLength": 1} },
+  "additionalProperties": {"type": "string"}
+}
