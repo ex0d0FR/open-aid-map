@@ -45,7 +45,11 @@ Uncomment the `routes` line in `wrangler.toml` (for example `idf.engadi.org`) an
 
 ## 6. Automatic deploys (optional)
 
-Add repository secrets `CLOUDFLARE_API_TOKEN` (template "Edit Cloudflare Workers") and `CLOUDFLARE_ACCOUNT_ID`, and a repository variable `DEPLOY_ENABLED = true`. Every merge to `main` then deploys.
+1. GitHub → Settings → Environments → create an environment (this repository uses `open-aid-map-env`).
+2. In that environment, add the secrets `CLOUDFLARE_API_TOKEN` (template "Edit Cloudflare Workers") and `CLOUDFLARE_ACCOUNT_ID`.
+3. `.github/workflows/deploy.yml` names the environment (`environment: open-aid-map-env`). If you copy the repository, change that name to yours.
+
+Every merge to `main` then deploys. You can also add protection rules to the environment (for example, a required reviewer) so that deploys wait for approval.
 
 ## Without the Worker
 
