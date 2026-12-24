@@ -1,6 +1,6 @@
 name: Deploy
 # Deploys the site and the Worker to Cloudflare when main changes.
-# Needs repository secrets CLOUDFLARE_API_TOKEN (template "Edit Cloudflare Workers") and CLOUDFLARE_ACCOUNT_ID.
+# Needs the environment "open-aid-map-env" with secrets CLOUDFLARE_API_TOKEN (template "Edit Cloudflare Workers") and CLOUDFLARE_ACCOUNT_ID.
 on:
   push:
     branches: [main]
@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   deploy:
-    if: ${{ vars.DEPLOY_ENABLED == 'true' }}
+    environment: open-aid-map-env
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
